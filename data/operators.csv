@@ -1,0 +1,7 @@
+BA,Operator,Full Name,Area Served,Reporting Time Zone
+CISO,CAISO,California Independent System Operator,California,Pacific
+ERCO,ERCOT,Electric Reliability Council of Texas,Texas,Central
+ISNE,ISO-NE,ISO New England,New England,Eastern
+MISO,MISO,Midcontinent Independent System Operator,Midwest and Gulf South,Eastern Standard (no DST)
+NYIS,NYISO,New York Independent System Operator,New York,Eastern
+PJM,PJM,PJM Interconnection,Mid-Atlantic and Ohio Valley,Eastern
